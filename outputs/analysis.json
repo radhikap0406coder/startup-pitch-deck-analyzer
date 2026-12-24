@@ -1,0 +1,155 @@
+{
+  "source_pdf": "sample_startup_pitch_deck.pdf",
+  "company_name": "NovaFood",
+  "extracted_metrics": {
+    "revenue": [
+      {
+        "value": 100000.0,
+        "currency": "USD",
+        "unit": null,
+        "period": "monthly",
+        "metric_label": "Monthly revenue",
+        "page": 3,
+        "evidence": "Monthly revenue: $100,000",
+        "confidence": "high"
+      },
+      {
+        "value": 1500000.0,
+        "currency": "USD",
+        "unit": null,
+        "period": "FY 2026",
+        "metric_label": "FY 2026 annual revenue",
+        "page": 4,
+        "evidence": "FY 2026 annual revenue: $1,500,000",
+        "confidence": "high"
+      },
+      {
+        "value": 100000.0,
+        "currency": "USD",
+        "unit": null,
+        "period": "current",
+        "metric_label": "Current monthly revenue",
+        "page": 4,
+        "evidence": "Current monthly revenue: $100,000",
+        "confidence": "high"
+      },
+      {
+        "value": 1200000.0,
+        "currency": "USD",
+        "unit": null,
+        "period": "current",
+        "metric_label": "Current ARR",
+        "page": 4,
+        "evidence": "Current ARR: $1,200,000",
+        "confidence": "high"
+      }
+    ],
+    "users": [
+      {
+        "value": 50000.0,
+        "currency": null,
+        "unit": null,
+        "period": null,
+        "metric_label": "Registered users",
+        "page": 3,
+        "evidence": "50,000 registered users",
+        "confidence": "high"
+      },
+      {
+        "value": 45000.0,
+        "currency": null,
+        "unit": null,
+        "period": "monthly",
+        "metric_label": "Monthly active users",
+        "page": 3,
+        "evidence": "45,000 monthly active users",
+        "confidence": "high"
+      },
+      {
+        "value": 1200.0,
+        "currency": null,
+        "unit": null,
+        "period": null,
+        "metric_label": "Restaurant partners",
+        "page": 3,
+        "evidence": "1,200 restaurant partners",
+        "confidence": "high"
+      },
+      {
+        "value": 50000.0,
+        "currency": null,
+        "unit": null,
+        "period": null,
+        "metric_label": "Registered users",
+        "page": 6,
+        "evidence": "Registered users: 50,000",
+        "confidence": "high"
+      },
+      {
+        "value": 45000.0,
+        "currency": null,
+        "unit": null,
+        "period": "monthly",
+        "metric_label": "Monthly active users",
+        "page": 6,
+        "evidence": "Monthly active users: 45,000",
+        "confidence": "high"
+      }
+    ],
+    "funding_ask": [
+      {
+        "value": 2000000.0,
+        "currency": "USD",
+        "unit": null,
+        "period": "seed round",
+        "metric_label": "Seed round funding raise",
+        "page": 5,
+        "evidence": "We are raising $2,000,000 to expand operations.",
+        "confidence": "high"
+      },
+      {
+        "value": 1500000.0,
+        "currency": "USD",
+        "unit": null,
+        "period": null,
+        "metric_label": "Funding ask",
+        "page": 6,
+        "evidence": "Funding ask: $1,500,000",
+        "confidence": "high"
+      }
+    ]
+  },
+  "inconsistencies": [
+    {
+      "type": "conflicting_funding_asks",
+      "severity": "high",
+      "category": "funding",
+      "metric": "funding ask",
+      "values": [
+        {
+          "value": 2000000.0,
+          "currency": "USD",
+          "page": 5,
+          "evidence": "We are raising $2,000,000 to expand operations."
+        },
+        {
+          "value": 1500000.0,
+          "currency": "USD",
+          "page": 6,
+          "evidence": "Funding ask: $1,500,000"
+        }
+      ],
+      "explanation": "The deck states different funding asks: 2,000,000 and 1,500,000. The relative difference is 25.0%. Verify which funding amount is correct."
+    }
+  ],
+  "summary": {
+    "total_metrics_extracted": 11,
+    "issues_found": 1,
+    "status": "REVIEW_REQUIRED"
+  },
+  "limitations": [
+    "This tool flags potential inconsistencies; it does not prove fraud or misrepresentation.",
+    "LLM extraction can miss or misread content. Verify each finding against the cited slide.",
+    "Scanned/image-only PDFs require OCR, which is not included in this version."
+  ]
+}

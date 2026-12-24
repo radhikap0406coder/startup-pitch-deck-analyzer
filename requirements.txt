@@ -1,0 +1,5 @@
+google-genai
+pymupdf
+pydantic
+python-dotenv
+pytest
