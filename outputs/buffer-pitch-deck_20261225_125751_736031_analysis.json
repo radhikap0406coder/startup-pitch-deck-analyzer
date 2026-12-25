@@ -1,0 +1,155 @@
+{
+  "source_pdf": "buffer-pitch-deck.pdf",
+  "company_name": "Buffer",
+  "extracted_metrics": {
+    "revenue": [
+      {
+        "value": 150000.0,
+        "currency": "USD",
+        "unit": "annual",
+        "period": "annual run rate",
+        "metric_label": "annual revenue run rate",
+        "page": 5,
+        "evidence": "$150,000 annual revenue run rate",
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": null,
+        "funding_round": null
+      },
+      {
+        "value": 150000.0,
+        "currency": "USD",
+        "unit": "annual",
+        "period": "October 2011",
+        "metric_label": "revenue",
+        "page": 6,
+        "evidence": "55,000 users ($150K revenue)",
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": null,
+        "funding_round": null
+      },
+      {
+        "value": 288000.0,
+        "currency": "USD",
+        "unit": "annual",
+        "period": "January 2012",
+        "metric_label": "revenue",
+        "page": 6,
+        "evidence": "100,000 users ($288K revenue)",
+        "confidence": "high",
+        "metric_status": "projected",
+        "population_type": null,
+        "funding_round": null
+      },
+      {
+        "value": 3600000.0,
+        "currency": "USD",
+        "unit": "annual",
+        "period": "January 2013",
+        "metric_label": "revenue",
+        "page": 6,
+        "evidence": "1 million users ($3.6M revenue)",
+        "confidence": "high",
+        "metric_status": "projected",
+        "population_type": null,
+        "funding_round": null
+      },
+      {
+        "value": 3600000.0,
+        "currency": "USD",
+        "unit": "annual",
+        "period": "At 1M users",
+        "metric_label": "projected revenue",
+        "page": 7,
+        "evidence": "At 1M users, our projected revenue is $3.6M",
+        "confidence": "high",
+        "metric_status": "projected",
+        "population_type": null,
+        "funding_round": null
+      }
+    ],
+    "users": [
+      {
+        "value": 800.0,
+        "currency": null,
+        "unit": null,
+        "period": null,
+        "metric_label": "Paying Users",
+        "page": 5,
+        "evidence": "800 Paying Users",
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "paying users",
+        "funding_round": null
+      },
+      {
+        "value": 55000.0,
+        "currency": null,
+        "unit": null,
+        "period": null,
+        "metric_label": "users",
+        "page": 5,
+        "evidence": "55,000 users, growing 40% per month",
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "registered users",
+        "funding_round": null
+      },
+      {
+        "value": 55000.0,
+        "currency": null,
+        "unit": null,
+        "period": "October 2011",
+        "metric_label": "users",
+        "page": 6,
+        "evidence": "55,000 users ($150K revenue)",
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "registered users",
+        "funding_round": null
+      },
+      {
+        "value": 100000.0,
+        "currency": null,
+        "unit": null,
+        "period": "January 2012",
+        "metric_label": "users",
+        "page": 6,
+        "evidence": "100,000 users ($288K revenue)",
+        "confidence": "high",
+        "metric_status": "projected",
+        "population_type": "registered users",
+        "funding_round": null
+      },
+      {
+        "value": 1000000.0,
+        "currency": null,
+        "unit": null,
+        "period": "January 2013",
+        "metric_label": "users",
+        "page": 6,
+        "evidence": "1 million users ($3.6M revenue)",
+        "confidence": "high",
+        "metric_status": "projected",
+        "population_type": "registered users",
+        "funding_round": null
+      }
+    ],
+    "funding_ask": []
+  },
+  "extraction_notes": [],
+  "inconsistencies": [],
+  "summary": {
+    "total_metrics_extracted": 10,
+    "issues_found": 0,
+    "status": "NO_FLAGS_FOUND"
+  },
+  "limitations": [
+    "This tool flags potential inconsistencies; it does not prove fraud or misrepresentation.",
+    "LLM extraction can miss or misread content. Verify each finding against the cited slide.",
+    "Scanned or image-only PDFs require OCR, which is not included in this version.",
+    "The validation rules are heuristic and may miss issues or produce false positives.",
+    "Absence of flagged issues does not guarantee that the pitch deck is accurate."
+  ]
+}

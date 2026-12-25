@@ -6,42 +6,54 @@
       {
         "value": 100000.0,
         "currency": "USD",
-        "unit": null,
-        "period": "monthly",
+        "unit": "monthly",
+        "period": null,
         "metric_label": "Monthly revenue",
         "page": 3,
         "evidence": "Monthly revenue: $100,000",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": null,
+        "funding_round": null
       },
       {
         "value": 1500000.0,
         "currency": "USD",
-        "unit": null,
+        "unit": "annual",
         "period": "FY 2026",
         "metric_label": "FY 2026 annual revenue",
         "page": 4,
         "evidence": "FY 2026 annual revenue: $1,500,000",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": null,
+        "funding_round": null
       },
       {
         "value": 100000.0,
         "currency": "USD",
-        "unit": null,
+        "unit": "monthly",
         "period": "current",
         "metric_label": "Current monthly revenue",
         "page": 4,
         "evidence": "Current monthly revenue: $100,000",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": null,
+        "funding_round": null
       },
       {
         "value": 1200000.0,
         "currency": "USD",
-        "unit": null,
+        "unit": "annual",
         "period": "current",
         "metric_label": "Current ARR",
         "page": 4,
         "evidence": "Current ARR: $1,200,000",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": null,
+        "funding_round": null
       }
     ],
     "users": [
@@ -50,30 +62,39 @@
         "currency": null,
         "unit": null,
         "period": null,
-        "metric_label": "Registered users",
+        "metric_label": "registered users",
         "page": 3,
         "evidence": "50,000 registered users",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "registered users",
+        "funding_round": null
       },
       {
         "value": 45000.0,
         "currency": null,
-        "unit": null,
-        "period": "monthly",
-        "metric_label": "Monthly active users",
+        "unit": "monthly",
+        "period": null,
+        "metric_label": "monthly active users",
         "page": 3,
         "evidence": "45,000 monthly active users",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "monthly active users",
+        "funding_round": null
       },
       {
         "value": 1200.0,
         "currency": null,
         "unit": null,
         "period": null,
-        "metric_label": "Restaurant partners",
+        "metric_label": "restaurant partners",
         "page": 3,
         "evidence": "1,200 restaurant partners",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "customers",
+        "funding_round": null
       },
       {
         "value": 50000.0,
@@ -83,17 +104,23 @@
         "metric_label": "Registered users",
         "page": 6,
         "evidence": "Registered users: 50,000",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "registered users",
+        "funding_round": null
       },
       {
         "value": 45000.0,
         "currency": null,
-        "unit": null,
-        "period": "monthly",
+        "unit": "monthly",
+        "period": null,
         "metric_label": "Monthly active users",
         "page": 6,
         "evidence": "Monthly active users: 45,000",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "actual",
+        "population_type": "monthly active users",
+        "funding_round": null
       }
     ],
     "funding_ask": [
@@ -101,11 +128,14 @@
         "value": 2000000.0,
         "currency": "USD",
         "unit": null,
-        "period": "seed round",
-        "metric_label": "Seed round funding raise",
+        "period": null,
+        "metric_label": "raising",
         "page": 5,
         "evidence": "We are raising $2,000,000 to expand operations.",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "projected",
+        "population_type": null,
+        "funding_round": "Seed"
       },
       {
         "value": 1500000.0,
@@ -115,10 +145,16 @@
         "metric_label": "Funding ask",
         "page": 6,
         "evidence": "Funding ask: $1,500,000",
-        "confidence": "high"
+        "confidence": "high",
+        "metric_status": "projected",
+        "population_type": null,
+        "funding_round": null
       }
     ]
   },
+  "extraction_notes": [
+    "Slide 5 states a fundraising amount of $2,000,000 for a Seed round, while Slide 6 lists a funding ask of $1,500,000."
+  ],
   "inconsistencies": [
     {
       "type": "conflicting_funding_asks",
@@ -128,18 +164,28 @@
       "values": [
         {
           "value": 2000000.0,
+          "unit": null,
           "currency": "USD",
+          "period": null,
+          "metric_status": "projected",
+          "population_type": null,
           "page": 5,
-          "evidence": "We are raising $2,000,000 to expand operations."
+          "evidence": "We are raising $2,000,000 to expand operations.",
+          "confidence": "high"
         },
         {
           "value": 1500000.0,
+          "unit": null,
           "currency": "USD",
+          "period": null,
+          "metric_status": "projected",
+          "population_type": null,
           "page": 6,
-          "evidence": "Funding ask: $1,500,000"
+          "evidence": "Funding ask: $1,500,000",
+          "confidence": "high"
         }
       ],
-      "explanation": "The deck states different funding asks: 2,000,000 and 1,500,000. The relative difference is 25.0%. Verify which funding amount is correct."
+      "explanation": "The deck states different funding amounts that may relate to the same funding context: USD 2,000,000 and USD 1,500,000. The relative difference is 25.0%. At least one funding context is missing or unspecified. Manually verify the original slides."
     }
   ],
   "summary": {
@@ -150,6 +196,8 @@
   "limitations": [
     "This tool flags potential inconsistencies; it does not prove fraud or misrepresentation.",
     "LLM extraction can miss or misread content. Verify each finding against the cited slide.",
-    "Scanned/image-only PDFs require OCR, which is not included in this version."
+    "Scanned or image-only PDFs require OCR, which is not included in this version.",
+    "The validation rules are heuristic and may miss issues or produce false positives.",
+    "Absence of flagged issues does not guarantee that the pitch deck is accurate."
   ]
 }
